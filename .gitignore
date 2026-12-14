@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+data/
+*.log
+config/bots.json
+agent-os-demo-server
